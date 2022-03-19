@@ -7,7 +7,7 @@ metadata:
     app: postgres
 data:
   QUARKUS_MONGODB_CONNECTION_STRING : mongodb://mongo:27017
-  COM_ETERATION_DEMO_USER_POSTSERVICECLIENT_MP_REST_URL : http://post-service:8080
+  COM_BOL_DEMO_USER_POSTSERVICECLIENT_MP_REST_URL : http://post-service:8080
 
 ---
 

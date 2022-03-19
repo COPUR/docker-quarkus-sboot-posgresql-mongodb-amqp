@@ -28,7 +28,7 @@ spec:
     spec:
       containers:
         - name: amq
-          image: vromero/activemq-artemis:2.9.0-alpine
+          image: vromero/activemq-artemis:latest-alpine
           imagePullPolicy: "IfNotPresent"
           ports:
             - containerPort: 8161

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectModuleManager">
+    <modules>
+      <module fileurl="file://$PROJECT_DIR$/game/library.iml" filepath="$PROJECT_DIR$/game/library.iml" />
+      <module fileurl="file://$PROJECT_DIR$/post-query-service/post-query-servcie.iml" filepath="$PROJECT_DIR$/post-query-service/post-query-servcie.iml" />
+      <module fileurl="file://$PROJECT_DIR$/post-service/post-servcie.iml" filepath="$PROJECT_DIR$/post-service/post-servcie.iml" />
+      <module fileurl="file://$PROJECT_DIR$/benchmark/quarkus-post-service/quarkus-post-servcie.iml" filepath="$PROJECT_DIR$/benchmark/quarkus-post-service/quarkus-post-servcie.iml" />
+      <module fileurl="file://$PROJECT_DIR$/benchmark/quarkus-reactive-post-service/quarkus-reactive-post-servcie.iml" filepath="$PROJECT_DIR$/benchmark/quarkus-reactive-post-service/quarkus-reactive-post-servcie.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/quarkus-springboot-k8s-mongodb-posgresql.iml" filepath="$PROJECT_DIR$/.idea/quarkus-springboot-k8s-mongodb-posgresql.iml" />
+      <module fileurl="file://$PROJECT_DIR$/benchmark/sboot-product-service/sb-product-service.iml" filepath="$PROJECT_DIR$/benchmark/sboot-product-service/sb-product-service.iml" />
+      <module fileurl="file://$PROJECT_DIR$/user-service/user-service.iml" filepath="$PROJECT_DIR$/user-service/user-service.iml" />
+    </modules>
+  </component>
+</project>

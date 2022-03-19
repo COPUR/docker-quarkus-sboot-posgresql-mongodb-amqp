@@ -3,7 +3,7 @@ version: '3'
 services:
 
   amq:
-    image: vromero/activemq-artemis:2.9.0-alpine
+    image: vromero/activemq-artemis:latest-alpine
     ports:
       - "8161:8161"
       - "61616:61616"
@@ -25,7 +25,7 @@ services:
       POSTGRES_HOST_AUTH_METHOD: trust
 
   elasticsearch:
-    image: elasticsearch:7.6.1
+    image: elasticsearch:8.1.0
     ports:
       - "9200:9200"
       - "9300:9300"
