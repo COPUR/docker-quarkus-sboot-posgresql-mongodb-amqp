@@ -17,7 +17,7 @@ plugins {
 repositories {
     mavenCentral()
 }
-group 'com.bol.candidate.copurAli'
+group 'com.bol.candidate.owner'
 version '0.0.1'
 
 dependencies {
@@ -58,5 +58,5 @@ testing {
 
 application {
     // Define the main class for the application.
-    mainClass = 'com.bol.candidate.copurAli.App'
+    mainClass = 'com.bol.candidate.owner.App'
 }
