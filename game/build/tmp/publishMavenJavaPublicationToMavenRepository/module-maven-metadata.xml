@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <metadata>
-  <groupId>com.bol.candidate.copurAli</groupId>
+  <groupId>com.bol.candidate.owner</groupId>
   <artifactId>game</artifactId>
   <versioning>
     <latest>0.0.1</latest>

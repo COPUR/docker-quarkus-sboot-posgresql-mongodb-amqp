@@ -454,7 +454,7 @@
           ]
         },
         {
-          "group": "com.bol.candidate.copurAli",
+          "group": "com.bol.candidate.owner",
           "module": "utilities",
           "version": {
             "requires": "0.0.1"

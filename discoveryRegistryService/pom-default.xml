@@ -56,7 +56,7 @@
       <scope>runtime</scope>
     </dependency>
     <dependency>
-      <groupId>com.bol.candidate.copurAli</groupId>
+      <groupId>com.bol.candidate.owner</groupId>
       <artifactId>utilities</artifactId>
       <version>0.0.1</version>
       <scope>runtime</scope>
